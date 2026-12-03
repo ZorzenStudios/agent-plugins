@@ -1,0 +1,14 @@
+{
+  "name": "agent-watchdog-line",
+  "displayName": "Agent Watchdog line",
+  "version": "1.0.1",
+  "description": "Shows Agent Watchdog's Prompt line next to Claude Code's prompt. Needs Agent Watchdog for VS Code.",
+  "author": {
+    "name": "Zorzen Studios",
+    "url": "https://zorzenstudios.dev"
+  },
+  "license": "UNLICENSED",
+  "types": "./types/index.d.ts",
+  "homepage": "https://agentwatchdog.app",
+  "repository": "https://github.com/ZorzenStudios/agent-plugins"
+}

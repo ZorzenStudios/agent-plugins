@@ -1,0 +1,17 @@
+{
+  "name": "zorzen",
+  "description": "Plugins by Zorzen Studios for AI coding agents.",
+  "owner": {
+    "name": "Zorzen Studios",
+    "url": "https://zorzenstudios.dev"
+  },
+  "plugins": [
+    {
+      "name": "agent-watchdog-line",
+      "source": "./claude-code/agent-watchdog-line",
+      "description": "Shows Agent Watchdog's Prompt line next to Claude Code's prompt. Needs Agent Watchdog for VS Code.",
+      "version": "1.0.1",
+      "homepage": "https://agentwatchdog.app"
+    }
+  ]
+}
